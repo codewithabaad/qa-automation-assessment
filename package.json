@@ -1,0 +1,25 @@
+{
+  "name": "qa-automation-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright (JavaScript) take-home assessment for broadwaypizza.com.pk",
+  "scripts": {
+    "postinstall": "playwright install chromium",
+    "test": "playwright test",
+    "test:desktop": "playwright test --project=desktop --headed",
+    "test:mobile": "playwright test --project=mobile --headed",
+    "test:tablet": "playwright test --project=tablet --headed",
+    "test:headed": "playwright test --headed",
+    "test:watch": "playwright test --headed",
+    "test:video": "playwright test --headed",
+    "test:three-runs": "playwright test --headed && playwright test --headed && playwright test --headed",
+    "test:relogin": "playwright test --project=desktop --grep @relogin --headed",
+    "login": "playwright test --project=setup",
+    "login:reset": "node -e \"require('fs').rmSync('playwright/.auth',{recursive:true,force:true})\" && playwright test --project=setup",
+    "report": "playwright show-report report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "dotenv": "^18.0.10"
+  }
+}

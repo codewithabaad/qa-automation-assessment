@@ -1,0 +1,7 @@
+Console and network log
+Test:     Part A - menu and UI > page never scrolls sideways @mobile-only
+Viewport: mobile-390x844
+Result:   passed
+Entries:  0 (0 from the site itself)
+
+No console errors or failed requests.

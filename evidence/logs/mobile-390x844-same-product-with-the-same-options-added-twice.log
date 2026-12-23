@@ -1,0 +1,7 @@
+Console and network log
+Test:     Edge cases - cart > same product with the same options added twice
+Viewport: mobile-390x844
+Result:   passed
+Entries:  0 (0 from the site itself)
+
+No console errors or failed requests.

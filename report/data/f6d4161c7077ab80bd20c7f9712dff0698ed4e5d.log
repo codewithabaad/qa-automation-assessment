@@ -1,0 +1,7 @@
+Console and network log
+Test:     Edge cases - cart > cart is kept after logging out and back in @relogin @desktop-only
+Viewport: desktop-1366x768
+Result:   skipped
+Entries:  0 (0 from the site itself)
+
+No console errors or failed requests.
